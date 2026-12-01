@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orlando Shop Express</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a2a5e;--bg2:#06183a;--text:#fdf8ef;--muted:#b9c6e0;--gold:#f2b84b;--red:#d93a46;--card:rgba(255,255,255,.06);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08224f;--bg2:#040f26}}
+:root[data-theme="dark"]{--bg:#08224f;--bg2:#040f26}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,var(--bg),var(--bg2));color:var(--text);font-family:Inter,system-ui,sans-serif;display:flex;justify-content:center}
+main{width:100%;max-width:460px;padding:36px 22px 28px;text-align:center}
+.logo{width:150px;height:auto;filter:drop-shadow(0 0 14px rgba(242,184,75,.35))}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:2.6rem;margin:6px 0 0;line-height:1}
+h2{font-size:1rem;letter-spacing:.35em;margin:8px 0 0;font-weight:600}
+.tag{font-family:'Playfair Display',Georgia,serif;font-style:italic;color:var(--gold);margin:18px 0 26px;font-size:1.15rem}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 22px;width:80%}
+a.btn{display:block;margin:0 0 14px;padding:16px;border:1.5px solid var(--gold);border-radius:999px;color:var(--text);text-decoration:none;font-weight:600;font-size:1.05rem;background:var(--card);transition:.2s}
+a.btn:hover,a.btn:active{background:var(--gold);color:#06183a;transform:translateY(-1px)}
+a.btn.main{background:var(--red);border-color:var(--red)}
+footer{margin-top:26px;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<main>
+<svg class="logo" viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<polygon points="112,8 116,19 128,19 118,26 122,38 112,31 102,38 106,26 96,19 108,19" fill="#f2b84b"/>
+<path d="M38 36h14l10 40h58l10-32H58" fill="none" stroke="#d93a46" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 44h68l-8 30H68z" fill="#d93a46"/>
+<circle cx="72" cy="96" r="7" fill="#d93a46"/><circle cx="118" cy="96" r="7" fill="#d93a46"/>
+<g fill="#f2b84b"><path d="M20 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M146 62l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M84 12l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+</svg>
+<h1>Orlando</h1>
+<h2>SHOP EXPRESS</h2>
+<p class="tag">¡Descubre, elige y déjanos traértelo!</p>
+<div class="rule"></div>
+<a class="btn main" href="https://wa.me/qr/BMRHDKM55ERFI1" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="https://chat.whatsapp.com/KlPbjPCmMOA1HJKJnuJk4g" target="_blank" rel="noopener">Comunidad WhatsApp</a>
+<a class="btn" href="https://www.tiktok.com/@orlando_shop_express?_t=ZS-8ydbUZgfBBv&_r=1" target="_blank" rel="noopener">TikTok</a>
+<a class="btn" href="https://www.instagram.com/orlando_shop_express?utm_source=qr&igsh=MWdtYzFxY3AzNDE1NA==" target="_blank" rel="noopener">Instagram</a>
+<a class="btn" href="https://www.facebook.com/share/1duhWdGKsz/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+<a class="btn" href="https://sites.google.com/view/orlandoshopexpress/inicio" target="_blank" rel="noopener">Página web</a>
+<footer>© 2026 Orlando Shop Express</footer>
+</main>
+</body>
+</html>
